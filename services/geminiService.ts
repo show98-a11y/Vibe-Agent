@@ -1,7 +1,7 @@
 import { AspectRatio, ImageSize } from "../types";
 
 // Prefer API_BASE (local .env) over OPENAI_BASE_URL to avoid contamination from host env vars
-const cleanBase = (process.env.API_BASE || process.env.OPENAI_BASE_URL || "https://noapi.ggb.today/v1").trim();
+const cleanBase = (process.env.API_BASE || process.env.OPENAI_BASE_URL || "").trim();
 const API_BASE = cleanBase.replace(/\s+/g, "").replace(/\/$/, "");
 const API_KEY = process.env.OPENAI_API_KEY || process.env.API_KEY || process.env.GEMINI_API_KEY;
 

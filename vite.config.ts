@@ -15,7 +15,7 @@ export default defineConfig(({ mode }) => {
         'process.env.GEMINI_API_KEY': JSON.stringify(env.GEMINI_API_KEY),
         'process.env.OPENAI_API_KEY': JSON.stringify(env.OPENAI_API_KEY),
         'process.env.OPENAI_BASE_URL': JSON.stringify(env.OPENAI_BASE_URL),
-        'process.env.API_BASE': JSON.stringify(env.API_BASE || env.OPENAI_BASE_URL || 'https://noapi.ggb.today/v1'),
+        'process.env.API_BASE': JSON.stringify(env.API_BASE || env.OPENAI_BASE_URL),
         'process.env.IMAGE_MODEL': JSON.stringify(env.IMAGE_MODEL),
       },
       resolve: {
